@@ -167,3 +167,46 @@ button{
     gap: 2rem;
     margin-top: 1.5rem;
 }
+/* Header */
+
+/* Body */
+.projects h3 {
+    margin: 1.5rem 0 0 2rem;
+}
+.main-body {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    padding-bottom: 5rem;
+}
+.content {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(15rem, 1fr));
+    gap: 2rem;
+    padding: 0.5rem 2rem;
+    grid-auto-rows: minmax(15rem, 1fr);
+}
+.card {
+    background-color: white;
+    border-left: 0.5rem solid #ECB631;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    color: grey;
+}
+.card-title{
+    color: black;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+.card-button {
+    display: flex;
+    justify-content: end;
+    margin-top: auto;
+    gap: 1.5rem;
+}
+.card-button svg{
+    fill: black;
+    height: 1.5rem;
+    width: 1.5rem;
+}
