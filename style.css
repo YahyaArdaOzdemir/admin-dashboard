@@ -15,11 +15,7 @@
 body {
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
-}
-
-img, picture, video, canvas, svg {
-  display: block;
-  max-width: 100%;
+  font-family: Roboto;
 }
 
 input, button, textarea, select {
@@ -61,3 +57,51 @@ h1, h2, h3, h4, h5, h6 {
 .main-body {
     background-color: #E3E8F0;
 }
+/* Sidebar */
+svg {
+    fill: white;
+    height: 3rem;
+    width: 3rem;
+}
+.sidebar > div {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.sidebar-first {
+    font-size: 2em;
+    padding: 1.5rem;
+}
+
+.sidebar-second, .sidebar-third {
+    font-size: 1.5em;
+    padding-top: 1rem;
+}
+
+.sidebar-second svg, .sidebar-third svg{
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+.sidebar-second ul, .sidebar-third ul {
+  display: grid;
+  gap: 15px;
+}
+
+.sidebar-third {
+    margin-top: 3rem;
+}
+
+li{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    list-style-type: none;
+    align-items: center;
+}
+/* Sidebar */
+
+/* Header */
