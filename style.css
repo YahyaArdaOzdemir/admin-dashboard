@@ -105,3 +105,65 @@ li{
 /* Sidebar */
 
 /* Header */
+input[type = search] {
+    background-color: #E3E8F0;
+    border: none;
+    border-radius: 10px;
+    width: 75%;
+}
+.header{
+    display: grid;
+    align-items: start;
+    grid-template-columns: 2fr 1fr;
+}
+.header svg{
+    fill: black;
+    height: 1.5rem;
+    width: 1.5rem;
+}
+.header-top-left{
+    display: flex;
+    padding: 1.5rem 2rem;
+    gap: 1rem;
+}
+.header-top-right{
+    display: flex;
+    padding: 0.5rem;
+    gap: 1rem;
+    align-items: center;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+img{
+    clip-path: circle();
+    height: 3rem;
+}
+
+.header-bottom-left {
+    margin-left: 2rem;
+    display: flex;
+    font-weight: bold;
+    padding: 1rem 0;
+}
+.header-bottom-left img {
+    height: 4rem;
+    margin-right: 1rem;
+}
+.greeting{
+    font-size: 0.8em;
+}
+.username{
+    font-size: 1.5em;
+}
+button{
+    background-color: #3490D3;
+    color: white;
+    border: none;
+    padding: 0.5rem 2rem;
+    border-radius: 30px;
+}
+.header-bottom-right {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
