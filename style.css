@@ -170,13 +170,13 @@ button{
 /* Header */
 
 /* Body */
-.projects h3 {
+/* Projects */
+.projects h3 , .announcements h3{
     margin: 1.5rem 0 0 2rem;
 }
 .main-body {
     display: grid;
     grid-template-columns: 2fr 1fr;
-    padding-bottom: 5rem;
 }
 .content {
     display: grid;
@@ -209,4 +209,30 @@ button{
     fill: black;
     height: 1.5rem;
     width: 1.5rem;
+}
+/* Announcements*/
+.other-part{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 3rem;
+}
+.announce-card{
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    margin-top: 0.5rem;
+    margin-right: 2rem;
+    color: grey;
+}
+.first, .second{
+    border-bottom: 1px solid grey;
+    padding: 1rem 0.5rem;
+}
+.third {
+    padding: 1rem 0.5rem;
+}
+.announce-title{
+    color: black;
+    font-size: 1.1em;
+    font-weight: bold;
 }
