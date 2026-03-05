@@ -137,6 +137,7 @@ input[type = search] {
 img{
     clip-path: circle();
     height: 3rem;
+    width: 3rem;
 }
 
 .header-bottom-left {
@@ -147,6 +148,7 @@ img{
 }
 .header-bottom-left img {
     height: 4rem;
+    width: 4rem;
     margin-right: 1rem;
 }
 .greeting{
@@ -171,7 +173,7 @@ button{
 
 /* Body */
 /* Projects */
-.projects h3 , .announcements h3{
+.projects h3 , .announcements h3, .trending h3{
     margin: 1.5rem 0 0 2rem;
 }
 .main-body {
@@ -235,4 +237,26 @@ button{
     color: black;
     font-size: 1.1em;
     font-weight: bold;
+}
+/* Trending */
+.trending h3{
+    padding-bottom: 0.85rem;
+}
+.trending-card{
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    display: grid;
+    gap: 2rem;
+    margin-right: 2rem;
+
+}
+.trend {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 1rem;
+    align-items: center;
+}
+.profession {
+    color: grey;
 }
